@@ -1,0 +1,119 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-image: url(https://github.com/collegecoders/HTML_CSS_Projects/blob/main/CollegeResto/Background2.png?raw=true);
+    background-size: 100%;
+    color: white;
+
+}
+.navbar{
+    
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 100px  0px 50px;
+    height: 70px;
+    align-items: center;
+}
+.links{
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+.nav-1{
+    display: flex;
+    align-items: center;
+    gap: 120px;
+}
+.links li {
+    font-size: 17px;
+    font-weight: 600;
+    color: orange;
+}
+.logo {
+    font-size: 30px;
+    font-weight: 600;
+    color: orange;
+}
+.icons i{
+    font-size: 19px;
+}
+.icons{
+    display: flex;
+    gap: 30px;
+    color: black;
+}
+.hero{
+    
+    display: flex;
+    align-items: center;
+    gap: 150px;
+   margin-top: 80px;
+}
+.left{
+   
+}
+.left{
+    display: flex;flex-direction: column;
+    padding-left: 240px;
+}
+.left-1{
+    font-size: 35px;
+    font-style: italic;
+}
+.left-2{
+   
+    font-size: 80px;
+    font-weight: 600;
+}
+.left-3{
+    font-size: 27px;
+    font-style: italic;
+    color: orange;
+    margin-bottom: 15px;
+
+}
+.left-4{
+    border: 1px solid white;
+    background:transparent;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 50px;
+}
+#food{
+    background: url(food.png);
+    width: 500px;
+    height: 500px;
+    background-size: cover;
+}
+.food{
+    border: 2px solid white;
+    border-radius: 50%;
+}
+#food1,#food2,#food3,#food4
+{  width: 120px;
+    height: 120px;
+    border: 1px solid white;
+    border-radius: 50%;
+}
+.items{
+    display: flex;
+    padding-left: 120px;
+    margin-top: -80px;
+    gap: 10px;
+}
+#food1{
+    background: url(food1.png);
+    background-size: cover;
+}
+#food2{
+    background: url(food2.png);
+    background-size: cover;
+}
+#food3{
+    background: url(food3.png);
+    background-size: cover;
+}
+#food4{
+    background: url(food4.png);
+    background-size: cover;
+}
